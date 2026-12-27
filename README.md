@@ -1,4 +1,7 @@
 # ROS 2 Learning Labs
+![ROS 2](https://img.shields.io/badge/ROS_2-Jazzy-22314E)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-24.04_LTS-E95420)
+![Python](https://img.shields.io/badge/Python-3.12-3776AB)
 
 A collection of practical ROS 2 coursework, experiments and learning notes in Python and C++. This repository records the development of robotics software skills, from node-level communication to application integration.
 

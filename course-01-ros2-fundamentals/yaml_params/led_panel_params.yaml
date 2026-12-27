@@ -1,0 +1,4 @@
+# Example recreated from the recovered led_panel node.
+/led_panel:
+  ros__parameters:
+    led_states: [0, 0, 0]

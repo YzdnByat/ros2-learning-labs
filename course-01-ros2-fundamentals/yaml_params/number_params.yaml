@@ -1,0 +1,5 @@
+# Example recreated from the recovered number_publisher node.
+/number_publisher:
+  ros__parameters:
+    number: 2
+    timer_period: 1.0

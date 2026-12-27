@@ -1,0 +1,5 @@
+# Example recreated from the recovered robot_news_station node.
+/robot_news_station:
+  ros__parameters:
+    robot_name: "C3PO"
+    timer_period: 1.0

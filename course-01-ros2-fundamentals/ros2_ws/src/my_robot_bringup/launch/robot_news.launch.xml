@@ -1,0 +1,26 @@
+<launch>
+    <node pkg="my_py_pkg" exec="robot_news_station" name="robot_news_station_giskard">
+        <param name="robot_name" value="Giskard"/>
+        <param name="timer_period" value="1.0"/>
+    </node>
+    <node pkg="my_py_pkg" exec="robot_news_station" name="robot_news_station_bb8">
+        <param name="robot_name" value="BB-8"/>
+        <param name="timer_period" value="1.0"/>
+    </node>
+    <node pkg="my_py_pkg" exec="robot_news_station" name="robot_news_station_daneel">
+        <param name="robot_name" value="Daneel"/>
+        <param name="timer_period" value="1.0"/>
+    </node>
+    <node pkg="my_py_pkg" exec="robot_news_station" name="robot_news_station_jander">
+        <param name="robot_name" value="Jander"/>
+        <param name="timer_period" value="1.0"/>
+    </node>
+    <node pkg="my_py_pkg" exec="robot_news_station" name="robot_news_station_c3po">
+        <param name="robot_name" value="C3PO"/>
+        <param name="timer_period" value="1.0"/>
+    </node>
+    <node pkg="my_py_pkg" exec="smartphone">
+
+    </node>
+
+</launch>
